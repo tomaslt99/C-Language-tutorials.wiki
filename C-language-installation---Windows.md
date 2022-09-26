@@ -2,24 +2,39 @@
 
 Download ["Code Blocks" - windows 64 bit (including compiler)](http://www.codeblocks.org/downloads/binaries/)
 
+### installation/setup
+
 Select:
 New project > Console application > everything else should be self explanatory.
 After setup click on the left side > Sources > open main.c
 
-Paste the code:
+> installation/setup
+* Select:
+New project > Console application > everything else should be self explanatory.
+* After setup click on the left side > Sources > open main.c
+
+
+
+> Paste the code:
+
+`#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    printf("Hello world!\n");
+    printf("Hello\n");
+    printf("World");
+    printf("!\n");
+
+    return 0;
+}`
+
 
 `#include <stdio.h>`
 `#include <stdlib.h>`
 
-`int main()`
-`{`
-    `printf("Hello world!\n");`
-    `printf("Hello\n");`
-    `printf("World");`
-    `printf("!\n");`
 
-    `return 0;`
-`}`
 
 -----------------------
 To run the code click "Build and run".
