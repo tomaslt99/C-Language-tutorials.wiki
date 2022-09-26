@@ -1,3 +1,5 @@
+based on [mikedane.com/programming-languages/c/](https://www.mikedane.com/programming-languages/c/)
+
 # C language installation - Windows
 
 Download ["Code Blocks" - windows 64 bit (including compiler)](http://www.codeblocks.org/downloads/binaries/)
