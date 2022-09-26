@@ -2,7 +2,7 @@
 
 Download ["Code Blocks" - windows 64 bit (including compiler)](http://www.codeblocks.org/downloads/binaries/)
 
-### installation/setup
+### "Code Blocks" installation/setup
 
 Select:
 New project > Console application > everything else should be self explanatory.
@@ -32,31 +32,15 @@ int main()
 }
 ```
 
-``` C
-`#include <stdio.h>`
-`#include <stdlib.h>`
-
 
 
 -----------------------
-To run the code click "Build and run".
+> Click "Build and run".
 
 Output:
+
+```C
 Hello world!
 Hello
 World!
-Footer
-© 2022 GitHub, Inc.
-Footer navigation
-Terms
-Privacy
-[Security](https://github.com/tomaslt99/C-Language-tutorials/security)
-Status
-Docs
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
-tomaslt99/C-Language-tutorials: C Language basic syntax tutorialsC-Language-tutorials/C language installation - Windows at main · tomaslt99/[C-Language-tutorials](https://github.com/tomaslt99/C-Language-tutorials)
+```
