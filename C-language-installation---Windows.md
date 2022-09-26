@@ -1,6 +1,6 @@
 # C language installation - Windows
 
-( [Windows 64 bit (including compiler)](http://www.codeblocks.org/downloads/binaries/))
+Download [Windows 64 bit (including compiler)](http://www.codeblocks.org/downloads/binaries/)
 
 Select:
 New project > Console application > everything else should be self explanatory.
