@@ -1,4 +1,4 @@
-# ### C language installation - Windows
+# C language installation - Windows
 
 ( [Windows 64 bit (including compiler)](http://www.codeblocks.org/downloads/binaries/))
 
