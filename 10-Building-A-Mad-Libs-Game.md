@@ -1,4 +1,4 @@
-based on [mikedane.com - C language](https://www.mikedane.com/programming-languages/c/creating-a-calculator/)
+based on [mikedane.com - C language]()
 
 # Building A Mad Libs Game
 
